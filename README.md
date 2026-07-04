@@ -6,10 +6,10 @@ This project explores whether rehearsing social interactions and environments wi
 ## Background and inspiration
 As a big fan of Nathan Fielder “Nathan for you” and his integration of robotics into his shows, particularly concepts such as the Claw of Shame, I wanted to explore the idea of rehearsing real-life situations through robotic implementation. His work demonstrated how rehearsing everyday scenarios with actors can provide an opportunity to practise, make mistakes, and gradually build confidence. Inspiring me to investigate whether robotics could also be used as a practical tool for preparation and confidence building.
 ## Objectives 
--> Design an adaptive robotic environment capable of responding to user behaviour.
--> Develop interactive rehearsal scenarios using speech recognition and text-to-speech.
--> Investigate whether repeated rehearsal within these environments can help users become more comfortable with unfamiliar situations.
--> Explore how the same framework can support both practical rehearsal and interactive storytelling.
+* Design an adaptive robotic environment capable of responding to user behaviour.
+* Develop interactive rehearsal scenarios using speech recognition and text-to-speech.
+* Investigate whether repeated rehearsal within these environments can help users become more comfortable with unfamiliar situations.
+* Explore how the same framework can support both practical rehearsal and interactive storytelling.
 ## Potential applications
 The project may be able to help people who are apprehensive about the many unknowns of the real world by giving them greater control through rehearsal. By practising situations in a safe and controlled environment, users may be able to build confidence before experiencing them for real.
 One initial application could be job interviews or customer service roles, where interactions are relatively structured and repetitive. These situations often carry significant pressure because they can affect a person's livelihood. Practising within a pressure free environment may allow users to improve their communication skills and approach real situations with greater confidence and composure.
@@ -20,4 +20,5 @@ With additional actuation and sensory components, the system could create highly
 I'm particularly interested in storytelling through robotics. While the initial application focuses on rehearsing real-world situations, another direction I would like to explore is using robotics to create more experimental and fantastical experiences that place the user at the centre of an evolving narrative.
 This would represent a more experimental phase of the project, allowing me to investigate fewer rigid concepts and explore how far adaptive robotic environments can be pushed. Rather than simply rehearsing practical situations, the system could present users with different themes, storylines, and challenges that require engagement, decision-making, and adaptation.
 In this way, the concept of rehearsal could extend beyond practical training into immersive and thought provoking experiences, demonstrating how adaptive robotic environments might be used not only for preparation but also for interactive storytelling.
+[For more information on future developments](https://github.com/frederickengland/Mimicry-Robotics-Based-on-The-Hit-show-the-Rehearsal/tree/main/Mimicry/Stage%20two%20of%20Project%20Electric%20Chair)
 
