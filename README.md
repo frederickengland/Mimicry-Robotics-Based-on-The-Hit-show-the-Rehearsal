@@ -6,10 +6,10 @@ This project explores whether rehearsing social interactions and environments wi
 ## Background and inspiration
 As a big fan of Nathan Fielder “Nathan for you” and his integration of robotics into his shows, particularly concepts such as the Claw of Shame, I wanted to explore the idea of rehearsing real-life situations through robotic implementation. His work demonstrated how rehearsing everyday scenarios with actors can provide an opportunity to practise, make mistakes, and gradually build confidence. Inspiring me to investigate whether robotics could also be used as a practical tool for preparation and confidence building.
 ## Objectives 
--> Design an adaptive robotic environment capable of responding to user behaviour.
--> Develop interactive rehearsal scenarios using speech recognition and text-to-speech.
--> Investigate whether repeated rehearsal within these environments can help users become more comfortable with unfamiliar situations.
--> Explore how the same framework can support both practical rehearsal and interactive storytelling.
+* Design an adaptive robotic environment capable of responding to user behaviour.
+* Develop interactive rehearsal scenarios using speech recognition and text-to-speech.
+* Investigate whether repeated rehearsal within these environments can help users become more comfortable with unfamiliar situations.
+* Explore how the same framework can support both practical rehearsal and interactive storytelling.
 ## Potential applications
 The project may be able to help people who are apprehensive about the many unknowns of the real world by giving them greater control through rehearsal. By practising situations in a safe and controlled environment, users may be able to build confidence before experiencing them for real.
 One initial application could be job interviews or customer service roles, where interactions are relatively structured and repetitive. These situations often carry significant pressure because they can affect a person's livelihood. Practising within a pressure free environment may allow users to improve their communication skills and approach real situations with greater confidence and composure.
