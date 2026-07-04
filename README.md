@@ -1,13 +1,23 @@
-# Mimicry-Robotics-Based-on-The-Hit-show-the-Rehearsal
+# Can an adaptive robotic environment improve confidence when rehearsing unfamiliar real-world situations?
 ## Abstract
-Nathan Fielder explored in Season 2 of The Rehearsal how rehearsing social interactions and environments may help autistic individuals become more comfortable in unfamiliar situations. Inspired by this concept, this project attempts to recreate interview-style environments using robotics instead of human actors.
-## Introduction
-This concept doesn't just stop at interviews I plan to use it with changing / escalating environments based on scores of what it is simulating.
+Exposure therapy is a psychological treatment designed to help people confront their fears and break patterns of avoidance. By safely and gradually exposing individuals to feared objects, situations, or memories, it retrains the brain to realise that the trigger is manageable rather than dangerous.
+Inspired by the principles behind rehearsal and gradual exposure, my project aims to investigate whether similar confidence-building benefits can be achieved by automating structured, unfamiliar situations. Initially, this will focus on interview environments, where questions are controlled and responses can be assessed against desirable qualities such as being hardworking, motivated, and team-oriented.
+This project explores whether rehearsing social interactions and environments within an adaptive robotic system can help individuals become more comfortable in unfamiliar situations. Rather than relying on human actors, the system will recreate these scenarios using robotics, speech recognition, and environmental feedback. The prototype will combine speech recognition, text-to-speech, robotic actuation, lighting, sound, and environmental feedback to create interactive rehearsal scenarios that adapt to the user's responses.
 ## Background and inspiration
-As a big fan of Nathan Fielder and his integration of robotics in his shows. E.g. Claw of shame. I wanted to pursue the idea of rehearsing real-life scenerios with robotic implementation starting with the most controlled being an interview and then working from there with situations with greater complexities
+As a big fan of Nathan Fielder “Nathan for you” and his integration of robotics into his shows, particularly concepts such as the Claw of Shame, I wanted to explore the idea of rehearsing real-life situations through robotic implementation. His work demonstrated how rehearsing everyday scenarios with actors can provide an opportunity to practise, make mistakes, and gradually build confidence. Inspiring me to investigate whether robotics could also be used as a practical tool for preparation and confidence building.
 ## Objectives 
+-> Design an adaptive robotic environment capable of responding to user behaviour.
+-> Develop interactive rehearsal scenarios using speech recognition and text-to-speech.
+-> Investigate whether repeated rehearsal within these environments can help users become more comfortable with unfamiliar situations.
+-> Explore how the same framework can support both practical rehearsal and interactive storytelling.
 ## Potential applications
-Well it may be able to help those fearful of the multiple unknowns of the "real world" by giving them more control and knowledge / rehearsal that can help build confidence and decrease fearfulness by practicing those scenerios.
-One such application could be in the job world, an interview is a lot of pressure, it's a scenerio that has the weight of a livlihood and lifestyle change. By practicing in a pressure free environment it then allows them to get better and have the confidence and calmness to approach the real interview.
-Then for the workplace it self which is also a an environment with lots of different people and high stakes situations that may be out of peoples comfort zones when approaching, well this concept could also be built in a way that could simulate those environments and help those uncomfortable by this, gain comfort.
+The project may be able to help people who are apprehensive about the many unknowns of the real world by giving them greater control through rehearsal. By practising situations in a safe and controlled environment, users may be able to build confidence before experiencing them for real.
+One initial application could be job interviews or customer service roles, where interactions are relatively structured and repetitive. These situations often carry significant pressure because they can affect a person's livelihood. Practising within a pressure free environment may allow users to improve their communication skills and approach real situations with greater confidence and composure.
+The concept could also extend to less structured environments involving multiple people, uncertainty, and higher-pressure interactions. Simulating these situations may help users become more comfortable navigating unfamiliar social environments while developing confidence and communication skills.
 ## Future developments
+Beyond practical rehearsal, I also see potential for this technology within immersive storytelling and entertainment.
+With additional actuation and sensory components, the system could create highly immersive experiences similar to interactive theatre or escape rooms, placing users inside dynamic environments that respond to their actions.
+I'm particularly interested in storytelling through robotics. While the initial application focuses on rehearsing real-world situations, another direction I would like to explore is using robotics to create more experimental and fantastical experiences that place the user at the centre of an evolving narrative.
+This would represent a more experimental phase of the project, allowing me to investigate fewer rigid concepts and explore how far adaptive robotic environments can be pushed. Rather than simply rehearsing practical situations, the system could present users with different themes, storylines, and challenges that require engagement, decision-making, and adaptation.
+In this way, the concept of rehearsal could extend beyond practical training into immersive and thought provoking experiences, demonstrating how adaptive robotic environments might be used not only for preparation but also for interactive storytelling.
+
