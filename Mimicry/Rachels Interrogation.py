@@ -1,69 +1,78 @@
-import speech_recognition as sr
-import time
-import pyttsx3
-
-# Initialise the speech engine once
-engine = pyttsx3.init()
+A = 0
+B = 0
 
 
-class DYNAMIC_RESPONSES:
-    def __init__(self):
-        self.Guilty_answer = (
-            "I want him back so bad. I wish I never poisoned him. "
-            "I would give all this money back if it meant he would be back with me."
-        )
-
-        self.Innocent_answer = (
-            "I'm grateful for our time together and I just wish I had met him sooner, "
-            "before the tumour on his head."
-        )
+def standard_dialogue():
+    print("\nOfficer: Thank you for speaking with us.")
 
 
-array = DYNAMIC_RESPONSES()
+def Ask_A():
+    print("Officer: Question A")
 
 
-def officer_speak(text):
-    print("Officer:", text)
-    engine.say(text)
-    engine.runAndWait()
-    time.sleep(0.5)
+def Ask_B():
+    print("Officer: Question B")
 
 
-def rachel_speak(text):
-    print("Rachel:", text)
-    engine.say(text)
-    engine.runAndWait()
-    time.sleep(0.5)
+def A_answer():
+    print("Rachel: Answer A")
 
 
-def practice_run():
+def B_answer():
+    print("Rachel: Answer B")
 
-    A = 0
-    B = 0
 
-    officer_speak(
-        "So Rachel, sorry to be meeting like this but we have some questions we hope you could help us with."
-    )
+def End_verdict():
+    print("\nWhat is your decision?")
+    print("A - Guilty")
+    print("B - Not Guilty")
+    return input("Choice: ").upper()
 
-    rachel_speak("Of course officer.")
 
-    # Example user choice
-    question = input("Type A or B: ").upper()
+def loop():
+    global A, B
 
-    if question == "A":
-        rachel_speak("Answer A")
-        A += 1
+    while True:
+
+        standard_dialogue()
+
+        print("\nChoose an option:")
+        print("A - Ask Question A")
+        print("B - Ask Question B")
+        print("END - Finish Interview")
+
+        answer = input("Choice: ").upper()
+
+        if answer == "A":
+            Ask_A()
+            A += 1
+            A_answer()
+
+        elif answer == "B":
+            Ask_B()
+            B += 1
+            B_answer()
+
+        elif answer == "END":
+            break
+
+        else:
+            print("Invalid option.")
+
+    verdict = End_verdict()
+
+    if verdict == "A":
+        print("You decided Rachel is GUILTY.")
+
+    elif verdict == "B":
+        print("You decided Rachel is NOT GUILTY.")
 
     else:
-        rachel_speak("Answer B")
-        B += 1
+        print("Invalid verdict.")
 
-    officer_speak("Okay, thank you for your honesty.")
+    print(f"\nQuestions asked:")
+    print(f"A questions: {A}")
+    print(f"B questions: {B}")
 
-    if A != 0:
-        officer_speak("Do you miss your husband?") # these need to be the next question really but for demo we'll stick with it and go back and make the state machine and then go back to this fix it and then start building dynamic responses.
-        rachel_speak(array.Guilty_answer)
 
-    if B != 0:
-        officer_speak("It must be hard going about your business. I can tell you miss him.")
-        rachel_speak(array.Innocent_answer)
+loop()
